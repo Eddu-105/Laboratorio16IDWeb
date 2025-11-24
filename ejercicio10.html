@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio10</title>
+    <style>
+    #cuadro {
+        width: 1000px;
+        height: 80px;
+        background: blue;
+        position: relative;
+        right: 0;
+        transition: left 1s;
+    }
+
+    .mover {
+        transform: translateX(300px);
+    }
+    </style>
+</head>
+<body>
+    <div id="cuadro"></div>
+
+    <button onclick="mover()">Mover</button>
+    <button onclick="reiniciar()">Reiniciar</button>
+
+    <script src="ejercicio10.js"></script>
+</body>
+</html>
